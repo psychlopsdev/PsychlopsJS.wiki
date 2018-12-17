@@ -1,1 +1,1 @@
-2017-2018 Psychlops Developers Team
+2017-2018 © Psychlops Developers Team
